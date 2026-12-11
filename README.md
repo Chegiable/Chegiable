@@ -21,7 +21,7 @@
 
 ## Контакты и ссылки
 
-- LinkedIn: [www.linkedin.com/in/диманиткин]
+- LinkedIn: [Дима Ниткин](www.linkedin.com/in/диманиткин)
 - Telegram: @Chegiable
 
 <!--
