@@ -12,9 +12,17 @@
 
 ## Стек технологий
 
+![SQL](https://img.shields.io/badge/SQL-Standard-blue)
 ![Python](https://img.shields.io/badge/Python-3.9+-blue)
+![Pandas](https://img.shields.io/badge/Pandas-1.x-green)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Seaborn-orange)
 ![PySpark](https://img.shields.io/badge/PySpark-3.x-orange)
 ![Airflow](https://img.shields.io/badge/Airflow-2.x-purple)
+
+## Контакты и ссылки
+
+- LinkedIn: [www.linkedin.com/in/диманиткин]
+- Telegram: @Chegiable
 
 <!--
 **Chegiable/Chegiable** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
